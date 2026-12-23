@@ -8,17 +8,17 @@ Bu repoda **EK-TM4C123GXL Tiva C LaunchPad** üzerinde yaptığım beş ödevi v
 
 | Ödev | CCS projesi | Uygulama | Kayıt |
 | --- | --- | --- | --- |
-| 1.1 | [LCD ve kayan yazı](projeler/01-lcd-kayan-yazi) | 16×2 LCD’yi 4 bit modunda sürme, metni ortalama ve kaydırma | [Video](docs/videolar/odev1.1.mp4) |
-| 1.2 | [LED ve butonlar](projeler/02-led-buton) | İki butonla kırmızı LED’in yanma ve sönme sürelerini değiştirme | [Video](docs/videolar/odev1.2.mp4) |
-| 2 | [Timer0A ile dijital saat](projeler/03-timer-saat) | Saniyede bir kesme üretme ve LCD’de yalnızca değişen haneleri yazma | [Video](docs/videolar/odev2.mp4) |
-| 10. hafta | [UART ile saat ve metin](projeler/04-uart-saat-metin) | [C# arayüzünden](projeler/pc-arayuz-csharp/hafta10odevi) bilgisayarın saatini ve metni karta gönderme | [Video](docs/videolar/hafta10.mp4) |
-| 11. hafta | [ADC ile sıcaklık ölçümü](projeler/05-adc-sicaklik) | Dahili sensörü okuma ve son 60 ölçümü [C# arayüzünde](projeler/pc-arayuz-csharp/h11) çizme | [Video](docs/videolar/hafta11.mp4) |
+| 1.1 | [LCD ve kayan yazı](projeler/01-lcd-kayan-yazi) | 16×2 LCD’yi 4 bit modunda sürme, metni ortalama ve kaydırma | [GIF](docs/gorseller/01-lcd-kayan-yazi.gif) · [MP4](docs/videolar/odev1.1.mp4) |
+| 1.2 | [LED ve butonlar](projeler/02-led-buton) | İki butonla kırmızı LED’in yanma ve sönme sürelerini değiştirme | [GIF](docs/gorseller/02-led-buton.gif) · [MP4](docs/videolar/odev1.2.mp4) |
+| 2 | [Timer0A ile dijital saat](projeler/03-timer-saat) | Saniyede bir kesme üretme ve LCD’de yalnızca değişen haneleri yazma | [GIF](docs/gorseller/03-timer-saat.gif) · [MP4](docs/videolar/odev2.mp4) |
+| 10. hafta | [UART ile saat ve metin](projeler/04-uart-saat-metin) | [C# arayüzünden](projeler/pc-arayuz-csharp/hafta10odevi) bilgisayarın saatini ve metni karta gönderme | [GIF](docs/gorseller/04-uart-saat-metin.gif) · [MP4](docs/videolar/hafta10.mp4) |
+| 11. hafta | [ADC ile sıcaklık ölçümü](projeler/05-adc-sicaklik) | Dahili sensörü okuma ve son 60 ölçümü [C# arayüzünde](projeler/pc-arayuz-csharp/h11) çizme | [GIF](docs/gorseller/05-adc-sicaklik.gif) · [MP4](docs/videolar/hafta11.mp4) |
 
 ## Çalışma görüntüleri
 
 | 1.1 · Kayan yazı | 1.2 · LED kontrolü | 2 · Dijital saat |
 | :---: | :---: | :---: |
-| [![LCD’de sağdan sola kayan AYTUNA yazısı](docs/gorseller/01-lcd-kayan-yazi.gif)](docs/videolar/odev1.1.mp4) | [![Kartın butonlarıyla kırmızı LED’in hızını değiştirme](docs/gorseller/02-led-buton.gif)](docs/videolar/odev1.2.mp4) | [![LCD’nin üst satırında ilerleyen saniyeler](docs/gorseller/03-timer-saat.gif)](docs/videolar/odev2.mp4) |
+| [![LCD’de sağdan sola kayan AYTUNA yazısı](docs/gorseller/01-lcd-kayan-yazi.gif)](docs/gorseller/01-lcd-kayan-yazi.gif) | [![Kartın butonlarıyla kırmızı LED’in hızını değiştirme](docs/gorseller/02-led-buton.gif)](docs/gorseller/02-led-buton.gif) | [![LCD’nin üst satırında ilerleyen saniyeler](docs/gorseller/03-timer-saat.gif)](docs/gorseller/03-timer-saat.gif) |
 | [main.c](projeler/01-lcd-kayan-yazi/main.c) | [main.c](projeler/02-led-buton/main.c) | [main.c](projeler/03-timer-saat/main.c) |
 
 - **Ödev 1.1** — Açılışta adımı ve öğrenci numaramı iki satıra ortaladım. İmleç ve ekran kaydırma denemelerinden sonra alt satırda `AYTUNA` yazısı sağdan sola kayıyor.
@@ -29,18 +29,18 @@ Bu repoda **EK-TM4C123GXL Tiva C LaunchPad** üzerinde yaptığım beş ödevi v
 
 **İkisini Gönder** düğmesine basınca arayüz önce bilgisayarın saatini, 100 ms sonra metni gönderiyor. Kart saati üst satıra, metni alt satıra yazıyor. İki onay da geldiğinde arayüzde **veri alındı** mesajı çıkıyor.
 
-| [Kart ve LCD · Video](docs/videolar/hafta10.mp4) | [SharpDevelop · Ekran görüntüsü](docs/gorseller/hafta10.png) |
+| [Kart ve LCD · GIF](docs/gorseller/04-uart-saat-metin.gif) | [SharpDevelop · Ekran görüntüsü](docs/gorseller/hafta10.png) |
 | :---: | :---: |
-| [![LCD’de 23:27:59’dan 23:28:00’a geçiş ve ARDA metni](docs/gorseller/04-uart-saat-metin.gif)](docs/videolar/hafta10.mp4) | [![Saat ve metin gönderme düğmeleriyle seri port arayüzü](docs/gorseller/hafta10.png)](docs/gorseller/hafta10.png) |
+| [![LCD’de 23:27:59’dan 23:28:00’a geçiş ve ARDA metni](docs/gorseller/04-uart-saat-metin.gif)](docs/gorseller/04-uart-saat-metin.gif) | [![Saat ve metin gönderme düğmeleriyle seri port arayüzü](docs/gorseller/hafta10.png)](docs/gorseller/hafta10.png) |
 | [Kart kodu](projeler/04-uart-saat-metin/main.c) | [Arayüz kodu](projeler/pc-arayuz-csharp/hafta10odevi/hafta10odevi/MainForm.cs) |
 
 ### 11. hafta · Dahili sıcaklık sensörü ve canlı grafik
 
 `ADC0` her ölçümde 64 örneğin ortalamasını donanımda alıyor. Kart saniyede bir ham ADC değerini bilgisayara gönderiyor. LCD’nin üst satırında saat ve sıcaklık, alt satırında metin ve dört haneli ADC değeri yer alıyor.
 
-| [Kart ve LCD · Video](docs/videolar/hafta11.mp4) | [SharpDevelop · Ekran görüntüsü](docs/gorseller/hafta11.png) |
+| [Kart ve LCD · GIF](docs/gorseller/05-adc-sicaklik.gif) | [SharpDevelop · Ekran görüntüsü](docs/gorseller/hafta11.png) |
 | :---: | :---: |
-| [![LCD’de saat, sıcaklık, metin ve ADC değeri](docs/gorseller/05-adc-sicaklik.gif)](docs/videolar/hafta11.mp4) | [![C# arayüzünde ADC değeri 2133, sıcaklık 18,6 °C ve canlı grafik](docs/gorseller/hafta11.png)](docs/gorseller/hafta11.png) |
+| [![LCD’de saat, sıcaklık, metin ve ADC değeri](docs/gorseller/05-adc-sicaklik.gif)](docs/gorseller/05-adc-sicaklik.gif) | [![C# arayüzünde ADC değeri 2133, sıcaklık 18,6 °C ve canlı grafik](docs/gorseller/hafta11.png)](docs/gorseller/hafta11.png) |
 | [Kart kodu](projeler/05-adc-sicaklik/main.c) | [Arayüz kodu](projeler/pc-arayuz-csharp/h11/h11/MainForm.cs) |
 
 Ekran görüntüsündeki `2133` okuması, `T (°C) = 147,5 − (75 × 3,3 × ADC) / 4096` hesabıyla **18,6 °C** veriyor. Bu değer mikrodenetleyicinin dahili sensörüne ait.
