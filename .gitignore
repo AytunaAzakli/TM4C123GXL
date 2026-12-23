@@ -1,0 +1,28 @@
+# Code Composer Studio
+.metadata/
+.launches/
+Debug/
+Release/
+*.obj
+*.out
+*.map
+*.d
+*.d_raw
+*_linkInfo.xml
+
+# SharpDevelop ve Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+*.suo
+*.user
+*.sln.cache
+*.csproj.user
+*.pdb
+
+# Yerel dosyalar
+Thumbs.db
+Desktop.ini
+.DS_Store
+*~
+*.bak

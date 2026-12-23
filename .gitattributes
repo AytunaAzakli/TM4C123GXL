@@ -1,0 +1,16 @@
+* text=auto
+*.md text eol=lf
+*.cs text eol=crlf
+*.sln text eol=crlf
+*.csproj text eol=crlf
+*.resx text eol=crlf
+*.c text eol=crlf
+*.cmd text eol=crlf
+*.mp4 binary
+*.gif binary
+*.png binary
+*.c linguist-language=C
+*.cmd linguist-language=Linker-Script
+**/tm4c123gh6pm_startup_ccs.c linguist-vendored
+**/tm4c123gh6pm.cmd linguist-vendored
+**/MainForm.Designer.cs linguist-generated
